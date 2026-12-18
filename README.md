@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Radan 👋
 
-<!--
-**RadanRahimzadeh/RadanRahimzadeh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Backend Developer | Python Learner
 
-Here are some ideas to get you started:
+I'm a student passionate about programming and software development, currently focusing on Python and building practical projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My goal is to become a Backend Developer and develop strong problem-solving and software engineering skills.
+
+### 🚀 Currently Learning
+- Python Programming
+- Problem Solving
+- Data Structures
+- Backend Development Fundamentals
+
+### 🛠️ Technologies & Tools
+- Python
+- Git
+- GitHub
+
+### 📂 My Projects
+
+**[Python Inventory Management](https://github.com/RadanRahimzadeh/python-inventory-management)**
+
+A Python-based inventory management system with product tracking, stock reports, and search functionality.
+
+**[Python Sales Management](https://github.com/RadanRahimzadeh/python-sales-management)**
+
+A Python-based sales management system with sales tracking, revenue calculations, and reporting features.
+
+### 🎯 My Goal
+
+To continuously improve my programming skills and grow into a professional Backend Developer.
+
+---
+
+*Always learning, always building.*
